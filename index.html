@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NXIUM.AI | AI-powered customer support for growing brands</title>
+<meta name="description" content="We build an AI-powered customer support department for growing brands. Instagram, Facebook, WhatsApp, email and website chat, with every reply following your policies.">
+<meta name="theme-color" content="#0B0B0F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%230B0B0F'/%3E%3Ccircle cx='11' cy='12' r='6' fill='%236366F1'/%3E%3Ccircle cx='25' cy='13' r='4.5' fill='%23A5B4FC'/%3E%3Ccircle cx='18' cy='26' r='5.5' fill='%23F8FAFC'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --purple:#4F46E5;
+  --indigo:#6366F1;
+  --light:#A5B4FC;
+  --cream:#F8FAFC;
+  --charcoal:#0B0B0F;
+  --card:#14141B;
+  --line:#26262F;
+  --muted:#B4B4C0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--charcoal);color:var(--cream);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+a:focus-visible{outline:3px solid var(--light);outline-offset:3px}
+.wrap{position:relative;max-width:1120px;margin:0 auto;padding:0 24px}
+.blob{position:absolute;border-radius:50%;pointer-events:none}
+.blob.one{right:-160px;top:-140px;width:620px;height:620px;background:radial-gradient(circle,var(--purple) 0%,transparent 70%);opacity:.5}
+.blob.two{left:-200px;top:520px;width:520px;height:520px;background:radial-gradient(circle,var(--indigo) 0%,transparent 70%);opacity:.22}
+
+/* nav */
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand span{font-weight:800;font-size:20px;letter-spacing:.18em}
+
+/* buttons */
+.btn{min-height:48px;padding:0 28px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700;font-size:16px;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--purple);color:#fff}
+.btn.primary:hover{background:var(--indigo)}
+.btn.ghost{border:1px solid var(--light);color:var(--cream);font-weight:500}
+.btn.ghost:hover{background:rgba(165,180,252,.12)}
+.btn.small{min-height:44px;padding:0 22px;font-size:15px}
+.btn.dark{background:var(--charcoal);color:var(--cream)}
+
+/* hero */
+.hero{position:relative;padding-top:72px;padding-bottom:88px}
+.pill{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--light);font-size:14px;font-weight:500}
+h1{margin:24px 0 20px;font-size:clamp(36px,6vw,64px);line-height:1.08;font-weight:800;max-width:900px}
+h1 em{font-style:normal;color:var(--indigo)}
+.lead{margin:0 0 36px;font-size:19px;line-height:1.6;color:var(--muted);max-width:680px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+
+/* channels */
+.channels{position:relative;border-top:1px solid #1E1E27;border-bottom:1px solid #1E1E27;background:#0F0F15}
+.channels .wrap{display:flex;gap:12px 36px;flex-wrap:wrap;justify-content:center;padding-top:22px;padding-bottom:22px;color:var(--muted);font-size:15px;font-weight:500}
+
+/* sections */
+section{position:relative}
+h2{margin:0 0 12px;font-size:clamp(28px,4vw,40px);font-weight:800}
+.sub{margin:0 0 40px;font-size:17px;color:var(--muted);max-width:620px;line-height:1.6}
+#services{padding-top:96px;padding-bottom:40px}
+#how{padding-top:80px;padding-bottom:40px}
+#how h2{margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.grid.steps{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.card h3{margin:0 0 10px;font-size:20px}
+.card p,.step p{margin:0;color:var(--muted);line-height:1.6;font-size:16px}
+.step .n{font-size:15px;font-weight:700;color:var(--light);margin-bottom:10px}
+.step h3{margin:0 0 8px;font-size:22px}
+
+/* cta */
+#contact{padding-top:64px;padding-bottom:72px}
+.cta{padding:56px 32px;border-radius:28px;background:linear-gradient(135deg,var(--purple) 0%,var(--light) 100%);color:var(--charcoal);text-align:center}
+.cta h2{margin-bottom:14px}
+.cta p{margin:0 auto 28px;font-size:18px;line-height:1.6;max-width:560px}
+.cta .mail{margin:20px 0 0;font-size:15px}
+.cta .mail a{text-decoration:underline;font-weight:700}
+
+/* footer */
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:28px;padding-bottom:40px;border-top:1px solid #1E1E27;color:var(--muted);font-size:14px}
+footer b{color:var(--light);font-weight:500}
+
+@media (max-width:560px){
+  .hero{padding-top:48px;padding-bottom:64px}
+  .lead{font-size:17px}
+  .btn{width:100%}
+  .btn.small{width:auto}
+  .cta{padding:40px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn{transition:none}
+  .btn:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="blob one" aria-hidden="true"></div>
+<div class="blob two" aria-hidden="true"></div>
+
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#top" aria-label="NXIUM home">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#F8FAFC"/></linearGradient></defs><circle cx="11" cy="12" r="7" fill="url(#g)"/><circle cx="25" cy="13" r="5" fill="url(#g)"/><circle cx="18" cy="26" r="6" fill="url(#g)"/></svg>
+      <span>NXIUM</span>
+    </a>
+    <a class="btn ghost small" data-wa href="https://wa.me/201064355355">Book a free call</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero wrap">
+    <div class="pill">Build. Scale. Grow. Smarter.</div>
+    <h1>An <em>AI-powered support department</em> for growing brands.</h1>
+    <p class="lead">We automate customer conversations across Instagram, Facebook, WhatsApp, email and website chat. Every reply follows your policies, and your team only handles the cases that need a human.</p>
+    <div class="actions">
+      <a class="btn primary" data-wa href="https://wa.me/201064355355">Talk to us on WhatsApp</a>
+      <a class="btn ghost" href="#how">How it works</a>
+    </div>
+  </div>
+
+  <div class="channels" aria-label="Supported channels">
+    <div class="wrap"><span>Instagram</span><span>Facebook</span><span>WhatsApp</span><span>Email</span><span>Website chat</span></div>
+  </div>
+
+  <section id="services" class="wrap">
+    <h2>What we build for you</h2>
+    <p class="sub">A complete support setup, not just a chatbot.</p>
+    <div class="grid">
+      <div class="card"><h3>Knowledge Base Setup</h3><p>FAQs, product info, policies, escalation rules and tone of voice, organised so the AI answers from your facts.</p></div>
+      <div class="card"><h3>Policy Mapping</h3><p>Your policies turned into clear rules the AI follows, so replies on refunds, shipping and compensation stay consistent.</p></div>
+      <div class="card"><h3>AI Support Agent</h3><p>Understands the question, checks your policy, searches your knowledge base and replies on every channel, around the clock.</p></div>
+      <div class="card"><h3>Human Escalation</h3><p>Sensitive or complex cases go to a named person on your team, with the full conversation attached.</p></div>
+      <div class="card"><h3>Revenue Leak Detection</h3><p>Finds recurring complaints, churn risks, product requests and missed opportunities hiding in your conversations.</p></div>
+      <div class="card"><h3>Weekly Intelligence Report</h3><p>Automation rate, escalation rate, top complaints, revenue risks and recommended actions, every week.</p></div>
+    </div>
+  </section>
+
+  <section id="how" class="wrap">
+    <h2>How we work with you</h2>
+    <div class="grid steps">
+      <div class="step"><div class="n">01</div><h3>Setup</h3><p>We gather your company information and build your knowledge base and FAQs.</p></div>
+      <div class="step"><div class="n">02</div><h3>Implementation</h3><p>We connect the system to your channels, activate the AI and hand over to your team.</p></div>
+      <div class="step"><div class="n">03</div><h3>Operation and follow-up</h3><p>Support runs around the clock and you get regular reports to keep improving.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <div class="cta">
+      <h2>Ready to take support off your plate?</h2>
+      <p>Tell us your monthly customer volume and the channels you use, and we will recommend the right setup.</p>
+      <a class="btn dark" data-wa href="https://wa.me/201064355355">Message us on WhatsApp</a>
+      <p class="mail">Or email: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>&copy; <span id="year">2026</span> NXIUM.AI</span><span>Build. Scale. Grow. <b>Smarter.</b></span></div>
+</footer>
+
+<script>
+(function () {
+  // Footer year
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+
+  // WhatsApp buttons open with a ready-made message
+  var msg = encodeURIComponent("Hi NXIUM, I'd like to know more about your AI customer support service.");
+  document.querySelectorAll('a[data-wa]').forEach(function (a) {
+    a.href = a.getAttribute('href').split('?')[0] + '?text=' + msg;
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+})();
+</script>
+</body>
+</html>
